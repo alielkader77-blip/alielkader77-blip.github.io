@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://alielkader77-blip.github.io/sitemap.xml
